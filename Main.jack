@@ -1,0 +1,27 @@
+class Main {
+   function void main() {
+      var int length, i, ch;
+      var String line, output;
+
+      let line = Keyboard.readLine("Enter a line to lowercase: ");
+      let length = line.length();
+      let output = String.new(length);
+     
+      let i = 0;
+      while (i < length) {
+         let ch = line.charAt(i);
+
+         if ((ch > 64) & (ch < 91)) {
+           do output.appendChar(ch + 32);
+         } else {
+           do output.appendChar(ch);
+         }
+
+         let i = i + 1;
+      }
+
+      do Output.printString("The lowercased line is: ");
+      do Output.printString(output);
+      return;
+   }
+}
